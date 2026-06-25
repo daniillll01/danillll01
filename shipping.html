@@ -1,0 +1,49 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKSZONE — Доставка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">KICKS<span>ZONE</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Каталог</a></li>
+                    <li><a href="cart.html">Корзина</a></li>
+                    <li><a href="shipping.html" class="active">Доставка</a></li>
+                    <li><a href="about.html">О компании</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="page-section">
+            <h2 class="section-title">Оформление Доставки</h2>
+            
+            <form class="shipping-form" action="index.html">
+                <div class="form-group">
+                    <label>ФИО Получателя</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Контактный номер</label>
+                    <input type="tel" value="+7" maxlength="12" pattern="\+7[0-9]{10}" title="Введите номер в формате +7 и 10 цифр" required>
+                </div>
+                <div class="form-group">
+                    <label>Адрес доставки</label>
+                    <textarea rows="3" placeholder="Город, Улица, Дом, Квартира" required></textarea>
+                </div>
+                <button type="submit" class="checkout-btn">Подтвердить заказ</button>
+            </form>
+
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 KICKSZONE. Все права защищены.</p>
+    </footer>
+</body>
+</html>
